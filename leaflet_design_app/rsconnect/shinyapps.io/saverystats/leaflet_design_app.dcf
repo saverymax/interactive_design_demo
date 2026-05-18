@@ -1,0 +1,10 @@
+name: leaflet_design_app
+title:
+username: saverystats
+account: saverystats
+server: shinyapps.io
+hostUrl: https://api.shinyapps.io/v1
+appId: 17377806
+bundleId: 12007339
+url: https://saverystats.shinyapps.io/leaflet_design_app/
+version: 1
